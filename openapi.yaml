@@ -1,0 +1,14 @@
+openapi: 3.0.0
+info:
+  title: Notification Prioritization API
+  version: 1.0.0
+paths:
+  /notifications/event:
+    post:
+      summary: Ingest notification
+  /decision/{event_id}:
+    get:
+      summary: Fetch decision explanation
+  /rules/update:
+    post:
+      summary: Update rules
